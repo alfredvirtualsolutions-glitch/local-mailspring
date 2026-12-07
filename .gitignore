@@ -81,3 +81,6 @@ client_secret.json
 /test-results
 /playwright-report
 /playwright/test-results/
+
+# HarnessKit session logs
+.harnesskit/
